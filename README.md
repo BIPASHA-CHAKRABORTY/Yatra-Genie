@@ -9,14 +9,7 @@ Instead of relying on a single AI prompt, Yatra Genie uses a **multi-agent archi
 ## 🚀 Live Demo
 
 🌐 **Live Application:**  
-https://yatra-genie.vercel.app
-
-💻 **GitHub Repository:**  
-https://github.com/nan1027/Yatra-Genie
-
-⚙️ **Backend Health Check:**  
-https://yatra-genie-api.onrender.com/api/health
-
+https://yatra-xsiy.onrender.com/
 ---
 
 ## ✨ Features
@@ -433,25 +426,15 @@ Independent agents run concurrently to improve response time.
 ## ⭐ Project Links
 
 🚀 **Live Demo:**  
-https://yatra-genie.vercel.app
-
-💻 **Source Code:**  
-https://github.com/nan1027/Yatra-Genie
-
-⚙️ **Backend Health Check:**  
-https://yatra-genie-api.onrender.com/api/health
-
+https://yatra-xsiy.onrender.com/
 ---
 
-## 👩‍💻 Author
+## DEVELOPER
 
-**Nandita Rishishwar**
+**Bipasha Chakraborty**
 
 B.Tech — Computer Science & Engineering  
 VIT Bhopal University
-
-GitHub:  
-https://github.com/nan1027
 
 ---
 

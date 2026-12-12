@@ -240,7 +240,7 @@ For production:
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key
-FRONTEND_URL=https://yatra-genie.vercel.app
+FRONTEND_URL=https://yatra-xsiy.onrender.com/
 ```
 
 ⚠️ **Never expose `GEMINI_API_KEY` in the frontend or commit it to GitHub.**
@@ -252,7 +252,7 @@ FRONTEND_URL=https://yatra-genie.vercel.app
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/nan1027/Yatra-Genie.git
+git clone https://github.com/BIPASHA-CHAKRABORTY/Yatra-Genie
 cd Yatra-Genie
 ```
 
@@ -306,11 +306,11 @@ http://localhost:8080
 
 ### Frontend — Vercel
 
-The React/Vite frontend is deployed on **Vercel**.
+The React/Vite frontend is deployed on **Render**.
 
 Production URL:
 
-https://yatra-genie.vercel.app
+https://yatra-xsiy.onrender.com/
 
 Required environment variable:
 
@@ -332,13 +332,7 @@ Required environment variables:
 
 ```env
 GEMINI_API_KEY=your_gemini_api_key
-FRONTEND_URL=https://yatra-genie.vercel.app
-```
-
-Backend health endpoint:
-
-```text
-https://yatra-genie-api.onrender.com/api/health
+FRONTEND_URL=https://yatra-xsiy.onrender.com/
 ```
 
 A successful response looks like:
@@ -385,7 +379,6 @@ If an AI or weather service fails, the application can provide fallback informat
 The backend also exposes a health-check endpoint:
 
 ```text
-GET /api/health
 ```
 
 ---
